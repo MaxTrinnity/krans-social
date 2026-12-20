@@ -1,0 +1,71 @@
+"""Krans Instagram poster. Reads schedule.json, posts the next due carousel to @krans.is.
+The token comes only from the GitHub secret IG_TOKEN. Nothing here prints it."""
+import json, os, sys, time, datetime, urllib.request, urllib.parse
+
+IG_USER = os.environ.get("IG_USER_ID", "17841477904277056")
+TOKEN = os.environ["IG_TOKEN"].strip()
+API = "https://graph.facebook.com/v24.0"
+RAW = "https://raw.githubusercontent.com/MaxTrinnity/krans-social/main/img"
+MODE = os.environ.get("MODE", "scheduled")      # scheduled | check | post_id
+POST_ID = os.environ.get("POST_ID", "").strip()
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace").replace(TOKEN, "***")
+        sys.exit(f"API error {e.code} on {path}: {body}")
+
+def wait_ready(cid):
+    for _ in range(30):
+        s = call("GET", cid, fields="status_code").get("status_code")
+        if s == "FINISHED": return
+        if s in ("ERROR", "EXPIRED"): sys.exit(f"Container {cid} status {s}")
+        time.sleep(5)
+    sys.exit(f"Container {cid} not ready in time")
+
+def publish(item):
+    kids = []
+    for name in item["slides"]:
+        r = call("POST", f"{IG_USER}/media", image_url=f"{RAW}/{item['id']}/{name}", is_carousel_item="true")
+        kids.append(r["id"])
+    for k in kids: wait_ready(k)
+    c = call("POST", f"{IG_USER}/media", media_type="CAROUSEL", children=",".join(kids), caption=item["caption"])
+    wait_ready(c["id"])
+    p = call("POST", f"{IG_USER}/media_publish", creation_id=c["id"])
+    return p["id"]
+
+sched = json.load(open("schedule.json"))
+posted = json.load(open("posted.json")) if os.path.exists("posted.json") else {}
+
+if MODE == "check":
+    me = call("GET", IG_USER, fields="username,media_count")
+    lim = call("GET", f"{IG_USER}/content_publishing_limit", fields="quota_usage,config")
+    print(f"Token works. Account: @{me.get('username')} · posts: {me.get('media_count')} · publishing limit: {lim}")
+    nxt = [s for s in sched if s["id"] not in posted]
+    print(f"{len(posted)} posted, {len(nxt)} waiting. Next: {nxt[0]['id']} on {nxt[0]['date']}" if nxt else "Nothing waiting.")
+    sys.exit(0)
+
+today = datetime.date.today().isoformat()
+if MODE == "post_id":
+    due = [s for s in sched if s["id"] == POST_ID]
+else:
+    due = [s for s in sched if s["id"] not in posted and s["date"] <= today]
+if not due:
+    print(f"Nothing due on {today}."); sys.exit(0)
+item = due[0]
+if item["id"] in posted and MODE != "post_id":
+    print("Already posted."); sys.exit(0)
+print(f"Posting {item['id']} ({item['date']}): {item['title']} · {len(item['slides'])} slides")
+media_id = publish(item)
+posted[item["id"]] = {"media_id": media_id, "posted_at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"}
+json.dump(posted, open("posted.json", "w"), indent=1)
+print(f"Done. Instagram media id {media_id}")

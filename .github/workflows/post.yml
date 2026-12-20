@@ -1,0 +1,38 @@
+name: Krans Instagram
+on:
+  schedule:
+    - cron: "37 9 * * *"    # 09:37 Reykjavík
+    - cron: "41 19 * * *"   # 19:41 Reykjavík (second post on double days)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = test the token only (posts nothing) · scheduled = post the next due post · post_id = post one chosen post now"
+        type: choice
+        options: [check, scheduled, post_id]
+        default: check
+      post_id:
+        description: "Only for post_id, e.g. P01"
+        required: false
+permissions:
+  contents: write
+concurrency: krans-instagram
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED == 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Post
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MODE: ${{ github.event.inputs.mode || 'scheduled' }}
+          POST_ID: ${{ github.event.inputs.post_id }}
+        run: python post.py
+      - name: Save what was posted
+        run: |
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git config user.name "krans-bot"; git config user.email "krans-bot@users.noreply.github.com"
+            git add posted.json && git commit -m "Posted" && git push
+          fi
