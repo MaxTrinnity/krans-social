@@ -60,6 +60,13 @@ if MODE == "check":
     me = call("GET", IG_USER, fields="username,media_count")
     lim = call("GET", f"{IG_USER}/content_publishing_limit", fields="quota_usage,config")
     print(f"Token works. Account: @{me.get('username')} · posts: {me.get('media_count')} · publishing limit: {lim}")
+    try:
+        d = call("GET", "debug_token", input_token=TOKEN).get("data", {})
+        exp = d.get("data_access_expires_at"); tex = d.get("expires_at")
+        f = lambda t: "never" if not t else datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d")
+        print(f"Token type: {d.get('type')} · token expires: {f(tex)} · data access expires: {f(exp)}")
+    except SystemExit as e:
+        print("Could not read token expiry:", e)
     nxt = [s for s in sched if s["id"] not in posted]
     print(f"{len(posted)} posted, {len(nxt)} waiting. Next: {nxt[0]['id']} on {nxt[0]['date']}" if nxt else "Nothing waiting.")
     sys.exit(0)
