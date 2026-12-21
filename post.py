@@ -24,15 +24,25 @@ def call(method, path, **params):
         body = e.read().decode(errors="replace").replace(TOKEN, "***")
         sys.exit(f"API error {e.code} on {path}: {body}")
 
-def wait_ready(cid):
-    for _ in range(30):
+def wait_ready(cid, tries=30):
+    for _ in range(tries):
         s = call("GET", cid, fields="status_code").get("status_code")
         if s == "FINISHED": return
         if s in ("ERROR", "EXPIRED"): sys.exit(f"Container {cid} status {s}")
         time.sleep(5)
     sys.exit(f"Container {cid} not ready in time")
 
+VID = os.environ.get("VIDEO_BASE", "https://raw.githubusercontent.com/MaxTrinnity/krans-social/main/vid")
+
+def publish_reel(item):
+    c = call("POST", f"{IG_USER}/media", media_type="REELS", video_url=f"{VID}/{item['video']}",
+             caption=item["caption"], share_to_feed="true", thumb_offset=str(item.get("cover_ms", 1500)))
+    wait_ready(c["id"], tries=90)   # video processing can take a few minutes
+    p = call("POST", f"{IG_USER}/media_publish", creation_id=c["id"])
+    return p["id"]
+
 def publish(item):
+    if item.get("type") == "reel": return publish_reel(item)
     kids = []
     for name in item["slides"]:
         r = call("POST", f"{IG_USER}/media", image_url=f"{RAW}/{item['id']}/{name}", is_carousel_item="true")
@@ -64,7 +74,7 @@ if not due:
 item = due[0]
 if item["id"] in posted and MODE != "post_id":
     print("Already posted."); sys.exit(0)
-print(f"Posting {item['id']} ({item['date']}): {item['title']} · {len(item['slides'])} slides")
+print(f"Posting {item['id']} ({item['date']}): {item['title']} · " + ("Reel" if item.get("type")=="reel" else f"{len(item['slides'])} slides"))
 media_id = publish(item)
 posted[item["id"]] = {"media_id": media_id, "posted_at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"}
 json.dump(posted, open("posted.json", "w"), indent=1)
