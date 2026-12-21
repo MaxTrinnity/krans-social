@@ -26,13 +26,13 @@ def call(method, path, **params):
 
 def wait_ready(cid, tries=30):
     for _ in range(tries):
-        s = call("GET", cid, fields="status_code").get("status_code")
+        r = call("GET", cid, fields="status_code,status"); s = r.get("status_code")
         if s == "FINISHED": return
-        if s in ("ERROR", "EXPIRED"): sys.exit(f"Container {cid} status {s}")
+        if s in ("ERROR", "EXPIRED"): sys.exit(f"Container {cid} status {s}: {r.get('status')}")
         time.sleep(5)
     sys.exit(f"Container {cid} not ready in time")
 
-VID = os.environ.get("VIDEO_BASE", "https://raw.githubusercontent.com/MaxTrinnity/krans-social/main/vid")
+VID = os.environ.get("VIDEO_BASE", "https://maxtrinnity.github.io/krans-social/vid")
 
 def publish_reel(item):
     c = call("POST", f"{IG_USER}/media", media_type="REELS", video_url=f"{VID}/{item['video']}",
@@ -62,6 +62,16 @@ if MODE == "check":
     print(f"Token works. Account: @{me.get('username')} · posts: {me.get('media_count')} · publishing limit: {lim}")
     nxt = [s for s in sched if s["id"] not in posted]
     print(f"{len(posted)} posted, {len(nxt)} waiting. Next: {nxt[0]['id']} on {nxt[0]['date']}" if nxt else "Nothing waiting.")
+    sys.exit(0)
+
+if MODE == "reel_test":
+    rid = POST_ID or "R02"
+    item = next(s for s in sched if s["id"] == rid)
+    url = f"{VID}/{item['video']}"
+    print(f"Test only (nothing is published): asking Instagram to fetch {url}")
+    c = call("POST", f"{IG_USER}/media", media_type="REELS", video_url=url, caption="test", share_to_feed="false")
+    wait_ready(c["id"], tries=90)
+    print(f"OK: Instagram downloaded and processed {rid}. Container {c['id']} was NOT published and expires by itself.")
     sys.exit(0)
 
 today = datetime.date.today().isoformat()

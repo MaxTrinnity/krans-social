@@ -8,7 +8,7 @@ on:
       mode:
         description: "check = test the token only (posts nothing) · scheduled = post the next due post · post_id = post one chosen post now"
         type: choice
-        options: [check, scheduled, post_id]
+        options: [check, scheduled, post_id, reel_test]
         default: check
       post_id:
         description: "Only for post_id, e.g. P01"
@@ -27,7 +27,7 @@ jobs:
       - name: Post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          VIDEO_BASE: ${{ vars.VIDEO_BASE || 'https://raw.githubusercontent.com/MaxTrinnity/krans-social/main/vid' }}
+          VIDEO_BASE: ${{ vars.VIDEO_BASE || 'https://maxtrinnity.github.io/krans-social/vid' }}
           MODE: ${{ github.event.inputs.mode || 'scheduled' }}
           POST_ID: ${{ github.event.inputs.post_id }}
         run: python post.py
