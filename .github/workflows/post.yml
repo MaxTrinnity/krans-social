@@ -27,6 +27,7 @@ jobs:
       - name: Post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          VIDEO_BASE: ${{ vars.VIDEO_BASE || 'https://raw.githubusercontent.com/MaxTrinnity/krans-social/main/vid' }}
           MODE: ${{ github.event.inputs.mode || 'scheduled' }}
           POST_ID: ${{ github.event.inputs.post_id }}
         run: python post.py
