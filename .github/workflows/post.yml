@@ -1,8 +1,12 @@
 name: Krans Instagram
 on:
   schedule:
-    - cron: "37 9 * * *"    # 09:37 Reykjavík
-    - cron: "41 19 * * *"   # 19:41 Reykjavík (second post on double days)
+    # GitHub runs timers late (sometimes hours), so try often; post.py posts at most
+    # one post before 19:00 and a second one after 19:00.
+    - cron: "37 9-18 * * *"            # hourly tries from 09:37 Reykjavík
+    - cron: "7 9-18 * * *"
+    - cron: "41 19-23 * * *"           # evening tries from 19:41
+    - cron: "11 20-23 * * *"
   workflow_dispatch:
     inputs:
       mode:

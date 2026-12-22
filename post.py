@@ -86,6 +86,12 @@ if MODE == "post_id":
     due = [s for s in sched if s["id"] == POST_ID]
 else:
     due = [s for s in sched if s["id"] not in posted and s["date"] <= today]
+    # GitHub's timer is often hours late, so the workflow tries many times a day.
+    # At most one post before 19:00 UTC and two in total per day.
+    done_today = sum(1 for v in posted.values() if v.get("posted_at", "").startswith(today))
+    allowed = 2 if datetime.datetime.utcnow().hour >= 19 else 1
+    if done_today >= allowed:
+        print(f"Already posted {done_today} today; nothing more for now."); sys.exit(0)
 if not due:
     print(f"Nothing due on {today}."); sys.exit(0)
 item = due[0]
