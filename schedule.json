@@ -1,7 +1,7 @@
 [
  {
   "id": "P01",
-  "date": "2026-12-28",
+  "date": "2026-12-22",
   "title": "Hvað er Krans? (festa)",
   "slides": [
    "01.jpg",
@@ -15,8 +15,16 @@
   "caption": "Kaþólskar bænir á íslensku. Allar á einum stað.\n\nRósakransinn með hljóði, kirkjuárið dag fyrir dag, dýrlingur dagsins, nóvenur, litaníur, Examen, sögur Biblíunnar og Listasafn með helgimyndum fyrir símann þinn.\n\nÓkeypis. Opnaðu krans.is og settu Krans á heimaskjáinn (hlekkur í bio).\n\nHaltu loganum lifandi.\n\n#krans #kaþólsk #bænir #rósakransinn #ísland"
  },
  {
+  "id": "X01",
+  "type": "reel",
+  "date": "2026-12-23",
+  "title": "Bæn til heilags Þorláks",
+  "video": "R32.mp4",
+  "caption": "Verndardýrlingur Íslands.\n\nÍ dag er Þorláksmessa. Heilagur Þorlákur, biskup í Skálholti, dó 23. desember 1193.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Stytta af heilögum Þorláki í Kristskirkju, Landakoti. Ljósmynd: Orf3us, Wikimedia Commons, almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #þorláksmessa #þorlákur"
+ },
+ {
   "id": "P02",
-  "date": "2026-12-29",
+  "date": "2026-12-23",
   "title": "Hver stendur á bak við Krans? (festa)",
   "slides": [
    "01.jpg",
@@ -28,6 +36,14 @@
    "07.jpg"
   ],
   "caption": "Hver stendur á bak við Krans?\n\nÉg heiti Maximo Max. Krans byrjaði með rósakransbæninni í Landakoti á laugardögum klukkan tólf, og spurningunni: af hverju er svona erfitt að finna kaþólskar bænir á íslensku?\n\nLestu áfram → og sjáðu hvernig Krans varð til.\n\nEf þú vilt heyra í mér: hello@krans.is\n\n#krans #kaþólsk #landakot #rósakransinn #trú"
+ },
+ {
+  "id": "X02",
+  "type": "reel",
+  "date": "2026-12-25",
+  "title": "Saga: Jólin",
+  "video": "S06.mp4",
+  "caption": "Guð kom sem barn.\n\nGleðileg jól.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gerard van Honthorst, Tilbeiðsla hirðanna, 1622 · Fra Angelico og Filippo Lippi, Tilbeiðsla vitringanna. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #jól #jólin"
  },
  {
   "id": "L03",
