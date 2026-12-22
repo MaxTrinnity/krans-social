@@ -95,7 +95,7 @@
   "date": "2027-01-06",
   "title": "Morgunbæn",
   "video": "R11.mp4",
-  "caption": "Fyrstu orð dagsins.\n\nStutt bæn til að byrja daginn.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Caspar David Friedrich, Morgunn í Risafjöllum, 1810–11. Berlín. Almenningseign.\n\n#bæn #kaþólsk #krans #morgunbæn"
+  "caption": "Fyrstu orð dagsins.\n\nStutt bæn til að byrja daginn.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Caspar David Friedrich, Morgunn í Risafjöllum, 1810–11. Berlín. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #morgunbæn"
  },
  {
   "id": "B02",
@@ -133,7 +133,7 @@
   "date": "2027-01-13",
   "title": "Faðir vor",
   "video": "R02.mp4",
-  "caption": "Bænin sem Jesús kenndi okkur sjálfur.\n\nJesús kenndi lærisveinum sínum þessa bæn (Matteus 6, Lúkas 11).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Carl Bloch, Fjallræðan, 1877. Frederiksborg-höll, Danmörku. Almenningseign.\n\n#bæn #kaþólsk #krans #faðirvor"
+  "caption": "Bænin sem Jesús kenndi okkur sjálfur.\n\nJesús kenndi lærisveinum sínum þessa bæn (Matteus 6, Lúkas 11).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Carl Bloch, Fjallræðan, 1877. Frederiksborg-höll, Danmörku. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #faðirvor"
  },
  {
   "id": "B01",
@@ -187,7 +187,7 @@
   "date": "2027-01-20",
   "title": "Kvöldbæn",
   "video": "R06.mp4",
-  "caption": "Áður en þú sofnar í kvöld.\n\nStutt bæn til að ljúka deginum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jean-François Millet, Angelus, 1857–59. Musée d'Orsay, París. Almenningseign.\n\n#bæn #kaþólsk #krans #kvöldbæn"
+  "caption": "Áður en þú sofnar í kvöld.\n\nStutt bæn til að ljúka deginum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jean-François Millet, Angelus, 1857–59. Musée d'Orsay, París. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #kvöldbæn"
  },
  {
   "id": "A04",
@@ -218,6 +218,14 @@
    "07.jpg"
   ],
   "caption": "Þegar norrænir menn komu til Íslands var landið ekki mannlaust.\n\nLestu áfram → og kynnstu fyrstu kristnu mönnunum á Íslandi.\n\nSagan öll kemur í bókinni Kaþólskt Ísland frá Krans. Væntanleg.\n\nBænir, kirkjuárið og dýrlingarnir á íslensku: krans.is (hlekkur í bio)\n\n#íslandssaga #paparnir #landnám #kaþólsk #krans"
+ },
+ {
+  "id": "S01",
+  "type": "reel",
+  "date": "2027-01-23",
+  "title": "Saga: Móse",
+  "video": "S01.mp4",
+  "caption": "Hann braut steintöflurnar.\n\nRunninn sem brann, boðorðin tíu og gullkálfurinn.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Rembrandt, Móse með boðorðin, 1659 · Domenichino, Móse og brennandi runninn · Valentin Bousch, steindur gluggi, 1532. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #móse"
  },
  {
   "id": "A05",
@@ -255,7 +263,15 @@
   "date": "2027-01-27",
   "title": "Trúarjátningin",
   "video": "R10.mp4",
-  "caption": "Öll kristin trú í einni bæn.\n\nPostullega trúarjátningin dregur saman það sem kirkjan trúir.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jan van Eyck, Tilbeiðsla lambsins, 1432. Genfaraltarið, Gent. Almenningseign.\n\n#bæn #kaþólsk #krans #trúarjátning"
+  "caption": "Öll kristin trú í einni bæn.\n\nPostullega trúarjátningin dregur saman það sem kirkjan trúir.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jan van Eyck, Tilbeiðsla lambsins, 1432. Genfaraltarið, Gent. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #trúarjátning"
+ },
+ {
+  "id": "S02",
+  "type": "reel",
+  "date": "2027-01-28",
+  "title": "Saga: Páll postuli",
+  "video": "S02.mp4",
+  "caption": "Hann ofsótti kristna menn.\n\nÍ vikunni minnist kirkjan þess þegar Páll sneri sér til Krists á leiðinni til Damaskus.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Caravaggio, Afturhvarf Páls, 1601 · Rafael, Páll prédikar í Aþenu, 1515 · Valentin de Boulogne, Páll skrifar bréf sín. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #páll"
  },
  {
   "id": "B04",
@@ -306,7 +322,7 @@
   "date": "2027-02-03",
   "title": "Borðbæn",
   "video": "R12.mp4",
-  "caption": "Áður en þú borðar.\n\nBæn fyrir og eftir máltíð.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fritz von Uhde, Borðbænin, 1885. Alte Nationalgalerie, Berlín. Almenningseign.\n\n#bæn #kaþólsk #krans #borðbæn"
+  "caption": "Áður en þú borðar.\n\nBæn fyrir og eftir máltíð.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fritz von Uhde, Borðbænin, 1885. Alte Nationalgalerie, Berlín. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #borðbæn"
  },
  {
   "id": "B05",
@@ -345,7 +361,7 @@
   "date": "2027-02-10",
   "title": "Bæn gegn hroka",
   "video": "R16.mp4",
-  "caption": "Þegar sjálfið tekur mest pláss.\n\nSyndirnar sjö og dyggðirnar sjö, ein bæn á viku alla föstuna. Fyrsta vika: hroki.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pieter Bruegel eldri, Babelsturninn, 1563. Kunsthistorisches Museum, Vín. Almenningseign.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar sjálfið tekur mest pláss.\n\nSyndirnar sjö og dyggðirnar sjö, ein bæn á viku alla föstuna. Fyrsta vika: hroki.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pieter Bruegel eldri, Babelsturninn, 1563. Kunsthistorisches Museum, Vín. Almenningseign.\nTónlist: J.S. Bach, sellósvíta nr. 1. John Michel leikur (CC BY-SA 3.0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
  },
  {
   "id": "A07",
@@ -367,7 +383,7 @@
   "date": "2027-02-11",
   "title": "Bæn fyrir sjúkum",
   "video": "R26.mp4",
-  "caption": "Fyrir þau sem eru veik og þau sem annast þau.\n\n11. febrúar er alþjóðlegur bænadagur sjúkra.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Luke Fildes, Læknirinn. Ljósmynd: Sailko, CC BY 3.0.\n\n#bæn #kaþólsk #krans #bænfyrirsjúkum"
+  "caption": "Fyrir þau sem eru veik og þau sem annast þau.\n\n11. febrúar er alþjóðlegur bænadagur sjúkra.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Luke Fildes, Læknirinn. Ljósmynd: Sailko, CC BY 3.0.\nTónlist: J.S. Bach, sellósvíta nr. 1. John Michel leikur (CC BY-SA 3.0).\n\n#bæn #kaþólsk #krans #bænfyrirsjúkum"
  },
  {
   "id": "B06",
@@ -383,6 +399,14 @@
    "07.jpg"
   ],
   "caption": "Af hverju er fastan 40 dagar? Og af hverju eru þeir í raun 46?\n\nLestu áfram →\n\nBænir fyrir hvern dag föstunnar, á íslensku: krans.is (hlekkur í bio)\n\n#fastan #langafasta #páskar #kaþólsk #krans"
+ },
+ {
+  "id": "S17",
+  "type": "reel",
+  "date": "2027-02-13",
+  "title": "Saga: Brottförin",
+  "video": "S17.mp4",
+  "caption": "Hafið opnaðist.\n\nÚr þrældómi í Egyptalandi til frelsis við Sínaífjall.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #móse #brottförin"
  },
  {
   "id": "C11",
@@ -419,7 +443,15 @@
   "date": "2027-02-17",
   "title": "Bæn gegn græðgi",
   "video": "R17.mp4",
-  "caption": "Þegar aldrei er nóg.\n\nSyndirnar sjö, önnur vika föstunnar: græðgi.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Quentin Matsys, Peningalánarinn og kona hans, 1514. Louvre, París. Ljósmynd: Ricardo Tulio Gandelman, CC BY 2.0.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar aldrei er nóg.\n\nSyndirnar sjö, önnur vika föstunnar: græðgi.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Quentin Matsys, Peningalánarinn og kona hans, 1514. Louvre, París. Ljósmynd: Ricardo Tulio Gandelman, CC BY 2.0.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+ },
+ {
+  "id": "S09",
+  "type": "reel",
+  "date": "2027-02-18",
+  "title": "Saga: Jakob",
+  "video": "S09.mp4",
+  "caption": "Hann glímdi við engil.\n\nStiginn til himins, glíman um nóttina og bróðirinn sem fyrirgaf.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #jakob"
  },
  {
   "id": "B07",
@@ -472,7 +504,15 @@
   "date": "2027-02-24",
   "title": "Bæn gegn öfund",
   "video": "R18.mp4",
-  "caption": "Þegar velgengni annarra svíður.\n\nSyndirnar sjö, þriðja vika föstunnar: öfund. Bræður Jósefs seldu hann af öfund (1. Mósebók 37).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jan Wildens, Jósef seldur af bræðrum sínum, 17. öld. Almenningseign.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar velgengni annarra svíður.\n\nSyndirnar sjö, þriðja vika föstunnar: öfund. Bræður Jósefs seldu hann af öfund (1. Mósebók 37).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jan Wildens, Jósef seldur af bræðrum sínum, 17. öld. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+ },
+ {
+  "id": "S03",
+  "type": "reel",
+  "date": "2027-02-25",
+  "title": "Saga: Pétur postuli",
+  "video": "S03.mp4",
+  "caption": "Hann afneitaði Jesú þrisvar.\n\nFiskimaðurinn sem féll og stóð upp aftur.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Duccio, Köllun Péturs og Andrésar · Poussin, Vígslusakramentið · Rembrandt, Afneitun Péturs, 1660 · Rafael, Pétur leystur úr fangelsi. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #pétur"
  },
  {
   "id": "B08",
@@ -510,7 +550,15 @@
   "date": "2027-03-03",
   "title": "Bæn gegn reiði",
   "video": "R19.mp4",
-  "caption": "Þegar skapið ræður.\n\nSyndirnar sjö, fjórða vika föstunnar: reiði. Eldri bróðirinn reiddist þegar týndi sonurinn kom heim (Lúkas 15).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rembrandt, Heimkoma glataða sonarins, um 1668. Hermitage, Sankti Pétursborg. Almenningseign.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar skapið ræður.\n\nSyndirnar sjö, fjórða vika föstunnar: reiði. Eldri bróðirinn reiddist þegar týndi sonurinn kom heim (Lúkas 15).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rembrandt, Heimkoma glataða sonarins, um 1668. Hermitage, Sankti Pétursborg. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+ },
+ {
+  "id": "S16",
+  "type": "reel",
+  "date": "2027-03-04",
+  "title": "Saga: Abraham",
+  "video": "S16.mp4",
+  "caption": "Hann lagði af stað án þess að vita hvert.\n\nAbraham er kallaður faðir allra sem trúa.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #abraham"
  },
  {
   "id": "B09",
@@ -578,7 +626,15 @@
   "date": "2027-03-10",
   "title": "Bæn gegn losta",
   "video": "R20.mp4",
-  "caption": "Þegar manneskja verður að hlut.\n\nSyndirnar sjö, fimmta vika föstunnar: losti.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rembrandt, Kristur og bersynduga konan, 1644. National Gallery, London. Almenningseign.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar manneskja verður að hlut.\n\nSyndirnar sjö, fimmta vika föstunnar: losti.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rembrandt, Kristur og bersynduga konan, 1644. National Gallery, London. Almenningseign.\nTónlist: J.S. Bach, sellósvíta nr. 1. John Michel leikur (CC BY-SA 3.0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+ },
+ {
+  "id": "S10",
+  "type": "reel",
+  "date": "2027-03-11",
+  "title": "Saga: Jósef og bræður hans",
+  "video": "S10.mp4",
+  "caption": "Bræður hans seldu hann.\n\nSagan um Jósef í Egyptalandi er saga um fyrirgefningu.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #jósef #fyrirgefning"
  },
  {
   "id": "B10",
@@ -647,7 +703,15 @@
   "date": "2027-03-17",
   "title": "Bæn gegn óhófi",
   "video": "R21.mp4",
-  "caption": "Þegar neyslan deyfir.\n\nSyndirnar sjö, sjötta vika föstunnar: óhóf.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pieter Bruegel eldri, Allsnægtalandið, 1567. Alte Pinakothek, München. Ljósmynd: David Monniaux, CC0.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar neyslan deyfir.\n\nSyndirnar sjö, sjötta vika föstunnar: óhóf.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pieter Bruegel eldri, Allsnægtalandið, 1567. Alte Pinakothek, München. Ljósmynd: David Monniaux, CC0.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+ },
+ {
+  "id": "S08",
+  "type": "reel",
+  "date": "2027-03-18",
+  "title": "Saga: Heilagur Jósef",
+  "video": "S08.mp4",
+  "caption": "Þögli dýrlingurinn.\n\nÁ morgun er Jósefsmessa. Í guðspjöllunum segir Jósef ekki eitt einasta orð.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Georges de La Tour, Jósef smiður, um 1642 · Murillo, Heilaga fjölskyldan · Honthorst, Tilbeiðsla hirðanna, 1622. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #jósef #jósefsmessa"
  },
  {
   "id": "A13",
@@ -692,6 +756,14 @@
   "caption": "Jósefslitanía, í heild sinni.\n\n19. mars er messa heilags Jósefs.\n\nVistaðu litaníuna og sendu hana á einhvern sem biður með þér.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Georges de La Tour, Heilagur Jósef smiður, um 1642. Louvre, París. Almenningseign.\n\n#bæn #kaþólsk #krans #heilagurjósef #litanía"
  },
  {
+  "id": "S04",
+  "type": "reel",
+  "date": "2027-03-21",
+  "title": "Saga: Dymbilvika",
+  "video": "S04.mp4",
+  "caption": "Ein vika breytti öllu.\n\nÍ dag er pálmasunnudagur. Dymbilvikan hefst.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Van Dyck, Innreiðin í Jerúsalem · Tintoretto, Fótaþvotturinn · Bouts, Síðasta kvöldmáltíðin · Cranach, Getsemane · Perugino, Krossfestingin · Van Eyck, Tilbeiðsla lambsins. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #dymbilvika #pálmasunnudagur"
+ },
+ {
   "id": "C16",
   "date": "2027-03-22",
   "title": "Innreiðin í Jerúsalem (hringgluggi), 15. öld",
@@ -713,7 +785,7 @@
   "date": "2027-03-24",
   "title": "Bæn gegn leti",
   "video": "R22.mp4",
-  "caption": "Þegar ekkert er þess virði.\n\nSyndirnar sjö, síðasta vika föstunnar: leti.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Johannes Vermeer, Mjólkurstúlkan, um 1658. Rijksmuseum, Amsterdam. Almenningseign.\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
+  "caption": "Þegar ekkert er þess virði.\n\nSyndirnar sjö, síðasta vika föstunnar: leti.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Johannes Vermeer, Mjólkurstúlkan, um 1658. Rijksmuseum, Amsterdam. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fastan #syndirnarsjö"
  },
  {
   "id": "C17",
@@ -736,7 +808,7 @@
   "date": "2027-03-25",
   "title": "Engill Drottins",
   "video": "R09.mp4",
-  "caption": "Í aldir hafa kirkjuklukkur kallað til þessarar bænar.\n\nEngill Drottins (Angelus) er beðinn kl. 6, 12 og 18. 25. mars er boðunardagur Maríu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fra Angelico, Boðun Maríu, 1434–36. Cortona. Ljósmynd: Sailko, CC BY-SA 4.0.\n\n#bæn #kaþólsk #krans #angelus #boðunmaríu"
+  "caption": "Í aldir hafa kirkjuklukkur kallað til þessarar bænar.\n\nEngill Drottins (Angelus) er beðinn kl. 6, 12 og 18. 25. mars er boðunardagur Maríu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fra Angelico, Boðun Maríu, 1434–36. Cortona. Ljósmynd: Sailko, CC BY-SA 4.0.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #angelus #boðunmaríu"
  },
  {
   "id": "A14",
@@ -866,7 +938,7 @@
   "date": "2027-04-07",
   "title": "Fagna þú, drottning himinsins",
   "video": "R23.mp4",
-  "caption": "Á páskatíma kemur þessi bæn í stað Engils Drottins.\n\nRegina Caeli er beðin frá páskum til hvítasunnu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: William-Adolphe Bouguereau, Konurnar við gröfina, 1890. Almenningseign.\n\n#bæn #kaþólsk #krans #páskar #reginacaeli"
+  "caption": "Á páskatíma kemur þessi bæn í stað Engils Drottins.\n\nRegina Caeli er beðin frá páskum til hvítasunnu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: William-Adolphe Bouguereau, Konurnar við gröfina, 1890. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #páskar #reginacaeli"
  },
  {
   "id": "B13",
@@ -897,6 +969,14 @@
    "07.jpg"
   ],
   "caption": "Einhvers staðar krýpur maður og biður fyrir syni sínum.\n\nÁrið 1444 var helgur dómur borinn um Markúsartorg í Feneyjum. Sagan segir að kaupmaður sem kraup og bað fyrir slösuðum syni sínum hafi verið bænheyrður. Bellini málaði hundruð manna.\n\nLestu áfram →\n\nListasafn Krans: krans.is (hlekkur í bio)\n\nMynd: Gentile Bellini, Skrúðganga á Markúsartorgi, 1496. Gallerie dell’Accademia, Feneyjum. Almenningseign.\n\n#feneyjar #bellini #listasaga #kaþólsk #krans"
+ },
+ {
+  "id": "S14",
+  "type": "reel",
+  "date": "2027-04-15",
+  "title": "Saga: Postularnir",
+  "video": "S14.mp4",
+  "caption": "Tólf venjulegir menn.\n\nJesús valdi fiskimenn, tollheimtumann og efasemdamann.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Duccio · Rubens, Andrés postuli · El Greco, Pétur og Páll · Velázquez, Jóhannes á Patmos · Caravaggio, Efasemdir Tómasar. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #postularnir"
  },
  {
   "id": "A17",
@@ -944,6 +1024,14 @@
   "caption": "Horfðu á Móse.\n\nÞessi stóri gluggi frá 1532 sýnir Móse með steintöflurnar og fólkið sem hlustar. Ártalið er skrifað í glerið neðst.\n\nLestu áfram →\n\nListasafn Krans: krans.is (hlekkur í bio)\n\nMynd: Valentin Bousch, Móse sýnir lögmálstöflurnar, steindur gluggi, 1532. Metropolitan Museum of Art, New York. Almenningseign (CC0).\n\n#móse #boðorðin #steindurgluggi #kaþólsk #krans"
  },
  {
+  "id": "S13",
+  "type": "reel",
+  "date": "2027-04-22",
+  "title": "Saga: Tákn Jesú",
+  "video": "S13.mp4",
+  "caption": "Vatn varð að víni.\n\nKana, fjallið og gröf Lasarusar.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Juan de Flandes, Brúðkaupið í Kana · Rafael, Ummyndunin · Rembrandt, Lasarus vakinn upp. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #kraftaverk #jesús"
+ },
+ {
   "id": "A18",
   "date": "2027-04-23",
   "title": "Heilagur Georg og drekinn",
@@ -987,6 +1075,14 @@
    "07.jpg"
   ],
   "caption": "Horfðu á svipinn.\n\nDavíð konungur orti sálmana. Edward Burne-Jones teiknaði hann með hörpu, kórónu og hvítan fugl á öxlinni, umkringdan blómum.\n\nLestu áfram →\n\nListasafn Krans: krans.is (hlekkur í bio)\n\nMynd: Edward Burne-Jones, Davíð konungur skáldið, steindur gluggi, 1863. Metropolitan Museum of Art, New York. Almenningseign (CC0).\n\n#davíð #sálmarnir #steindurgluggi #kaþólsk #krans"
+ },
+ {
+  "id": "S12",
+  "type": "reel",
+  "date": "2027-04-28",
+  "title": "Saga: Dæmisögur Jesú",
+  "video": "S12.mp4",
+  "caption": "Hann kenndi með sögum.\n\nTýndi sauðurinn, faríseinn og tollheimtumaðurinn, miskunnarlausi þjónninn.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Philippe de Champaigne (eignað), Góði hirðirinn · Barent Fabritius, 1661 · Jan Sanders van Hemessen, um 1556. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #dæmisögur"
  },
  {
   "id": "A19",
@@ -1067,7 +1163,7 @@
   "date": "2027-05-05",
   "title": "Maríubæn",
   "video": "R03.mp4",
-  "caption": "Fyrstu orð þessarar bænar sagði engill.\n\nFyrri hluti Maríubænarinnar eru orð engilsins Gabríels og Elísabetar (Lúkas 1). Maí er mánuður Maríu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: John William Waterhouse, Boðun Maríu, 1914. Almenningseign.\n\n#bæn #kaþólsk #krans #maríubæn #maría"
+  "caption": "Fyrstu orð þessarar bænar sagði engill.\n\nFyrri hluti Maríubænarinnar eru orð engilsins Gabríels og Elísabetar (Lúkas 1). Maí er mánuður Maríu.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: John William Waterhouse, Boðun Maríu, 1914. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #maríubæn #maría"
  },
  {
   "id": "C26",
@@ -1113,6 +1209,14 @@
    "07.jpg"
   ],
   "caption": "Horfðu í augun.\n\nÞessi konungur sat einu sinni á grein í stórum glugga sem sýndi ætt Jesú, allt aftur til Jesse, föður Davíðs konungs. Glerið er næstum 800 ára gamalt.\n\nLestu áfram →\n\nSteindir gluggar í Listasafni Krans: krans.is (hlekkur í bio)\n\nMynd: Konungur úr Jesse-glugga, Þýskaland, um 1260–70. Metropolitan Museum of Art, New York. Almenningseign (Open Access, CC0).\n\n#steindurgluggi #miðaldir #listasaga #kaþólsk #krans"
+ },
+ {
+  "id": "S05",
+  "type": "reel",
+  "date": "2027-05-12",
+  "title": "Saga: María mey",
+  "video": "S05.mp4",
+  "caption": "Ung stúlka sagði já.\n\nMaí er mánuður Maríu.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Fra Angelico, Boðunin · Steindur gluggi, Vitjunin, 1444 · Velázquez, Krýning Maríu og Flekklaus getnaður. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#saga #biblían #kaþólsk #krans #maría #maímánuður"
  },
  {
   "id": "A21",
@@ -1195,7 +1299,15 @@
   "date": "2027-05-19",
   "title": "Salve Regina",
   "video": "R04.mp4",
-  "caption": "Munkar hafa sungið hana fyrir svefninn í nærri þúsund ár.\n\nSalve Regina er frá 11. öld og er víða sungin í lok dags, í náttsöngnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Sassoferrato, María á bæn, 17. öld. Nationalmuseum, Stokkhólmi. Almenningseign.\n\n#bæn #kaþólsk #krans #salveregina #maría"
+  "caption": "Munkar hafa sungið hana fyrir svefninn í nærri þúsund ár.\n\nSalve Regina er frá 11. öld og er víða sungin í lok dags, í náttsöngnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Sassoferrato, María á bæn, 17. öld. Nationalmuseum, Stokkhólmi. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #salveregina #maría"
+ },
+ {
+  "id": "S18",
+  "type": "reel",
+  "date": "2027-05-20",
+  "title": "Saga: Rut",
+  "video": "S18.mp4",
+  "caption": "Hún neitaði að fara.\n\nRutarbók er ein stysta bók Biblíunnar. Rut varð langamma Davíðs konungs.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#saga #biblían #kaþólsk #krans #rut"
  },
  {
   "id": "B19",
@@ -1232,7 +1344,7 @@
   "date": "2027-05-23",
   "title": "Lofgerðarbæn",
   "video": "R05.mp4",
-  "caption": "24 orð. Öll eilífðin.\n\nÍ dag er þrenningarhátíð.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Andrei Rúblev, Þrenningin, um 1411. Tretjakov-safnið, Moskvu. Almenningseign.\n\n#bæn #kaþólsk #krans #þrenningin #lofgerð"
+  "caption": "24 orð. Öll eilífðin.\n\nÍ dag er þrenningarhátíð.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Andrei Rúblev, Þrenningin, um 1411. Tretjakov-safnið, Moskvu. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #þrenningin #lofgerð"
  },
  {
   "id": "C31",
@@ -1270,7 +1382,7 @@
   "date": "2027-05-27",
   "title": "Blessaður veri Guð",
   "video": "R30.mp4",
-  "caption": "Bæn sem beðin er frammi fyrir altarissakramentinu.\n\nÞessar lofgjörðir eru beðnar við tilbeiðslu altarissakramentisins. Í þessari viku er dýrðarhátíð altarissakramentisins.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fra Angelico, Krýning Maríu, um 1432–35. Uffizi, Flórens. Ljósmynd: Gsimonov, CC0.\n\n#bæn #kaþólsk #krans #altarissakramentið"
+  "caption": "Bæn sem beðin er frammi fyrir altarissakramentinu.\n\nÞessar lofgjörðir eru beðnar við tilbeiðslu altarissakramentisins. Í þessari viku er dýrðarhátíð altarissakramentisins.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Fra Angelico, Krýning Maríu, um 1432–35. Uffizi, Flórens. Ljósmynd: Gsimonov, CC0.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #altarissakramentið"
  },
  {
   "id": "B20",
@@ -1353,7 +1465,7 @@
   "date": "2027-06-04",
   "title": "Að samlíkjast hjarta Jesú",
   "video": "R27.mp4",
-  "caption": "Átta ákallanir. Eitt hjarta.\n\nÍ dag er hátíð hins alhelga hjarta Jesú.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pompeo Batoni, Hjarta Jesú, 1767. Il Gesù, Róm. Almenningseign.\n\n#bæn #kaþólsk #krans #hjartajesú"
+  "caption": "Átta ákallanir. Eitt hjarta.\n\nÍ dag er hátíð hins alhelga hjarta Jesú.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pompeo Batoni, Hjarta Jesú, 1767. Il Gesù, Róm. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #hjartajesú"
  },
  {
   "id": "C33",
@@ -1448,7 +1560,15 @@
   "date": "2027-06-16",
   "title": "Dagleg helgunarbæn",
   "video": "R28.mp4",
-  "caption": "Gefðu Guði daginn þinn.\n\nBæn til að helga Guði allt sem dagurinn ber með sér.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rafael, Mond-krossfestingin (smáatriði), 1502–03. National Gallery, London. Almenningseign.\n\n#bæn #kaþólsk #krans #helgunarbæn"
+  "caption": "Gefðu Guði daginn þinn.\n\nBæn til að helga Guði allt sem dagurinn ber með sér.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Rafael, Mond-krossfestingin (smáatriði), 1502–03. National Gallery, London. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #helgunarbæn"
+ },
+ {
+  "id": "S15",
+  "type": "reel",
+  "date": "2027-06-17",
+  "title": "Saga: Elía",
+  "video": "S15.mp4",
+  "caption": "Hann fór til himins í eldvagni.\n\nSpámaðurinn sem gafst næstum upp, og engillinn sem kom til hans.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, sellósvíta nr. 1. John Michel leikur (CC BY-SA 3.0).\n\n#saga #biblían #kaþólsk #krans #elía"
  },
  {
   "id": "B23",
@@ -1478,6 +1598,14 @@
    "07.jpg"
   ],
   "caption": "Horfðu á drekann.\n\nÍ Babýlon var dreki sem menn tilbáðu sem guð. Daníel sagðist geta drepið hann án sverðs. Hann gaf honum kökur úr biki, fitu og hári, og drekinn sprakk. Saga sem fáir þekkja.\n\nSagan er í Daníelsbók, 14. kafla.\n\nLestu áfram →\n\nBiblían á íslensku í Krans: krans.is (hlekkur í bio)\n\nMynd: Hringgluggi, Daníel drepur drekann, Suður-Niðurlönd, um 1520. Metropolitan Museum of Art, New York. Almenningseign (Open Access, CC0).\n\n#daníel #biblían #steindurgluggi #kaþólsk #krans"
+ },
+ {
+  "id": "S11",
+  "type": "reel",
+  "date": "2027-06-23",
+  "title": "Saga: Daníel",
+  "video": "S11.mp4",
+  "caption": "Hann svaf hjá ljónum.\n\nDaníel var trúr Guði í framandi landi.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #daníel"
  },
  {
   "id": "A28",
@@ -1515,7 +1643,7 @@
   "date": "2027-06-25",
   "title": "Bæn til alhelga hjarta Jesú",
   "video": "R31.mp4",
-  "caption": "Eitt er ómögulegt fyrir hjarta Jesú.\n\nJúní er mánuður hjarta Jesú. Þessi stutta bæn er beðin þrisvar sinnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pompeo Batoni, Hjarta Jesú, 1767. Il Gesù, Róm. Almenningseign.\n\n#bæn #kaþólsk #krans #hjartajesú"
+  "caption": "Eitt er ómögulegt fyrir hjarta Jesú.\n\nJúní er mánuður hjarta Jesú. Þessi stutta bæn er beðin þrisvar sinnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Pompeo Batoni, Hjarta Jesú, 1767. Il Gesù, Róm. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #hjartajesú"
  },
  {
   "id": "C36",
@@ -1553,7 +1681,7 @@
   "date": "2027-06-29",
   "title": "Ó, Guð, þú sem ert skjól vort",
   "video": "R15.mp4",
-  "caption": "Bæn fyrir kirkjunni allri.\n\n29. júní er messa postulanna Péturs og Páls.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Guido Reni, Pétur og Páll postular, um 1605. Pinacoteca di Brera, Mílanó. Almenningseign.\n\n#bæn #kaþólsk #krans #pétur #páll"
+  "caption": "Bæn fyrir kirkjunni allri.\n\n29. júní er messa postulanna Péturs og Páls.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Guido Reni, Pétur og Páll postular, um 1605. Pinacoteca di Brera, Mílanó. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #pétur #páll"
  },
  {
   "id": "L04",
@@ -1604,7 +1732,7 @@
   "date": "2027-07-07",
   "title": "Ferðabæn",
   "video": "R13.mp4",
-  "caption": "Áður en þú leggur af stað.\n\nBæn fyrir ferðalagið, stutt eða langt.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Verkstæði Andrea del Verrocchio, Tobías og engillinn, um 1470–80. National Gallery, London. Almenningseign.\n\n#bæn #kaþólsk #krans #ferðabæn"
+  "caption": "Áður en þú leggur af stað.\n\nBæn fyrir ferðalagið, stutt eða langt.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Verkstæði Andrea del Verrocchio, Tobías og engillinn, um 1470–80. National Gallery, London. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #ferðabæn"
  },
  {
   "id": "B26",
@@ -1780,6 +1908,14 @@
    "06.jpg"
   ],
   "caption": "Horfðu á kossinn.\n\nÍ dag er messudagur Joakims og Önnu, foreldra Maríu. Giotto málar þau mætast við Gullna hliðið og kyssast.\n\nLestu áfram →\n\nListasafn Krans: krans.is (hlekkur í bio)\n\nMynd: Giotto, Fundur við Gullna hliðið, um 1305, Scrovegni-kapellan, Padúa. Almenningseign.\n\n#joakimoganna #giotto #kaþólsk #krans"
+ },
+ {
+  "id": "S07",
+  "type": "reel",
+  "date": "2027-07-29",
+  "title": "Saga: Marta, María og Lasarus",
+  "video": "S07.mp4",
+  "caption": "Jesús grét.\n\nÍ dag er messudagur systkinanna í Betaníu.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Jan Brueghel yngri og Rubens, Jesús hjá Mörtu og Maríu, um 1628 · Rembrandt, Lasarus vakinn upp, um 1630. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #marta #lasarus"
  },
  {
   "id": "B29",
@@ -1966,7 +2102,7 @@
   "date": "2027-08-18",
   "title": "Memorare",
   "video": "R08.mp4",
-  "caption": "„Aldrei hefur það komið fyrir…“\n\nMemorare hefur lengi verið kennd við heilagan Bernharð frá Clairvaux.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Antonello da Messina, María við boðunina, um 1476. Palermo. Almenningseign.\n\n#bæn #kaþólsk #krans #memorare #maría"
+  "caption": "„Aldrei hefur það komið fyrir…“\n\nMemorare hefur lengi verið kennd við heilagan Bernharð frá Clairvaux.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Antonello da Messina, María við boðunina, um 1476. Palermo. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#bæn #kaþólsk #krans #memorare #maría"
  },
  {
   "id": "B32",
@@ -2258,7 +2394,7 @@
   "date": "2027-09-29",
   "title": "Heilagur Mikael",
   "video": "R01.mp4",
-  "caption": "Bænin sem páfinn lét biðja eftir hverri messu.\n\nLeó XIII páfi bætti bæninni til heilags Mikaels við bænirnar eftir lágmessu árið 1886. 29. september er Mikjálsmessa.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Guido Reni, Heilagur Mikael erkiengill, um 1636. Santa Maria della Concezione, Róm. Almenningseign.\n\n#bæn #kaþólsk #krans #heilagurmikael #mikjálsmessa"
+  "caption": "Bænin sem páfinn lét biðja eftir hverri messu.\n\nLeó XIII páfi bætti bæninni til heilags Mikaels við bænirnar eftir lágmessu árið 1886. 29. september er Mikjálsmessa.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Guido Reni, Heilagur Mikael erkiengill, um 1636. Santa Maria della Concezione, Róm. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #heilagurmikael #mikjálsmessa"
  },
  {
   "id": "B38",
@@ -2281,7 +2417,7 @@
   "date": "2027-10-02",
   "title": "Verndarengilsbæn",
   "video": "R14.mp4",
-  "caption": "Kirkjan kennir að þú eigir þinn eigin engil.\n\n2. október er messa verndarenglanna (Trúfræðsluritið 336).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Félix Castelo, Verndarengill, 17. öld. Almenningseign.\n\n#bæn #kaþólsk #krans #verndarengill"
+  "caption": "Kirkjan kennir að þú eigir þinn eigin engil.\n\n2. október er messa verndarenglanna (Trúfræðsluritið 336).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Félix Castelo, Verndarengill, 17. öld. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #verndarengill"
  },
  {
   "id": "A46",
@@ -2333,7 +2469,7 @@
   "date": "2027-10-09",
   "title": "Elsku Jesús",
   "video": "R25.mp4",
-  "caption": "Móðir Teresa lét systurnar biðja hana á hverjum degi.\n\nBænin er eftir heilagan John Henry Newman. 9. október er messa hans.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Heinrich Hofmann, Kristur og ungi auðmaðurinn, 1889. Riverside Church, New York. Almenningseign.\n\n#bæn #kaþólsk #krans #newman #móðirteresa"
+  "caption": "Móðir Teresa lét systurnar biðja hana á hverjum degi.\n\nBænin er eftir heilagan John Henry Newman. 9. október er messa hans.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Heinrich Hofmann, Kristur og ungi auðmaðurinn, 1889. Riverside Church, New York. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #newman #móðirteresa"
  },
  {
   "id": "C53",
@@ -2509,7 +2645,7 @@
   "date": "2027-11-02",
   "title": "Fyrir framliðnum",
   "video": "R07.mp4",
-  "caption": "Bæn fyrir þau sem þú saknar.\n\n2. nóvember er allra sálna messa. Kirkjan biður fyrir öllum látnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jakub Schikaneder, Allra sálna messa, 1888. Almenningseign.\n\n#bæn #kaþólsk #krans #allrasálnamessa"
+  "caption": "Bæn fyrir þau sem þú saknar.\n\n2. nóvember er allra sálna messa. Kirkjan biður fyrir öllum látnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Jakub Schikaneder, Allra sálna messa, 1888. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #allrasálnamessa"
  },
  {
   "id": "A50",
@@ -2532,7 +2668,7 @@
   "date": "2027-11-03",
   "title": "Fyrir framliðnum",
   "video": "R24.mp4",
-  "caption": "Bæn fyrir öllum sem farnir eru.\n\nÍ nóvember biður kirkjan sérstaklega fyrir látnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Arnold Böcklin, Eyja hinna dauðu, 1880. Kunstmuseum Basel. Almenningseign.\n\n#bæn #kaþólsk #krans #allrasálnamessa"
+  "caption": "Bæn fyrir öllum sem farnir eru.\n\nÍ nóvember biður kirkjan sérstaklega fyrir látnum.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Arnold Böcklin, Eyja hinna dauðu, 1880. Kunstmuseum Basel. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #allrasálnamessa"
  },
  {
   "id": "B43",
@@ -2572,7 +2708,7 @@
   "date": "2027-11-10",
   "title": "Vinur sálnanna",
   "video": "R29.mp4",
-  "caption": "Í dag deyja yfir 150.000 manns. Biddu fyrir þeim.\n\nBæn fyrir deyjendum. Heilagur Jósef er verndardýrlingur deyjandi.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Giuseppe Maria Crespi, Heilagur Jósef, 18. öld. Gemäldegalerie Alte Meister, Dresden. Ljósmynd: Dguendel, CC BY 4.0.\n\n#bæn #kaþólsk #krans #fyrirdeyjendum"
+  "caption": "Í dag deyja yfir 150.000 manns. Biddu fyrir þeim.\n\nBæn fyrir deyjendum. Heilagur Jósef er verndardýrlingur deyjandi.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Giuseppe Maria Crespi, Heilagur Jósef, 18. öld. Gemäldegalerie Alte Meister, Dresden. Ljósmynd: Dguendel, CC BY 4.0.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #fyrirdeyjendum"
  },
  {
   "id": "A51",
@@ -2878,7 +3014,7 @@
   "date": "2027-12-23",
   "title": "Bæn til heilags Þorláks",
   "video": "R32.mp4",
-  "caption": "Verndardýrlingur Íslands.\n\nÍ dag er Þorláksmessa. Heilagur Þorlákur, biskup í Skálholti, dó 23. desember 1193.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Stytta af heilögum Þorláki í Kristskirkju, Landakoti. Ljósmynd: Orf3us, Wikimedia Commons, almenningseign.\n\n#bæn #kaþólsk #krans #þorláksmessa #þorlákur"
+  "caption": "Verndardýrlingur Íslands.\n\nÍ dag er Þorláksmessa. Heilagur Þorlákur, biskup í Skálholti, dó 23. desember 1193.\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Stytta af heilögum Þorláki í Kristskirkju, Landakoti. Ljósmynd: Orf3us, Wikimedia Commons, almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #þorláksmessa #þorlákur"
  },
  {
   "id": "C01",
@@ -2896,6 +3032,14 @@
    "09.jpg"
   ],
   "caption": "Horfðu á ljósið.\n\nGerrit van Honthorst málaði Tilbeiðslu hirðanna árið 1622. Ljósið í myndinni kemur ekki frá lampa eða glugga. Það kemur frá Barninu í jötunni.\n\nLestu áfram → og sjáðu hvernig hver og einn tekur á móti því.\n\nHvaða andlit snertir þig mest?\n\nFleiri málverk og bænir á íslensku: krans.is (hlekkur í bio)\n\nMynd: Gerrit van Honthorst, Tilbeiðsla hirðanna, 1622. Wallraf-Richartz-safnið, Köln. Almenningseign.\n\n#jól #listasaga #kaþólsk #krans #honthorst"
+ },
+ {
+  "id": "S06",
+  "type": "reel",
+  "date": "2027-12-25",
+  "title": "Saga: Jólin",
+  "video": "S06.mp4",
+  "caption": "Guð kom sem barn.\n\nGleðileg jól.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gerard van Honthorst, Tilbeiðsla hirðanna, 1622 · Fra Angelico og Filippo Lippi, Tilbeiðsla vitringanna. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #jól #jólin"
  },
  {
   "id": "C03",
