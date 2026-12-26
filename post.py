@@ -45,7 +45,7 @@ def publish(item):
     if item.get("type") == "reel": return publish_reel(item)
     kids = []
     for name in item["slides"]:
-        r = call("POST", f"{IG_USER}/media", image_url=f"{RAW}/{item['id']}/{name}", is_carousel_item="true")
+        r = call("POST", f"{IG_USER}/media", image_url=f"{RAW}/{item.get('dir', item['id'])}/{name}", is_carousel_item="true")
         kids.append(r["id"])
     for k in kids: wait_ready(k)
     c = call("POST", f"{IG_USER}/media", media_type="CAROUSEL", children=",".join(kids), caption=item["caption"])
