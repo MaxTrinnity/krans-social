@@ -82,10 +82,38 @@ if MODE == "reel_test":
     sys.exit(0)
 
 today = datetime.date.today().isoformat()
+
+# by_hand posts (the Saturday fact posts): Max posts them himself with music. The script only
+# steps in from 19:00 UTC on the day, and only if the post is not already on the account.
+def norm(t): return "".join(ch for ch in (t or "").lower() if ch.isalnum())[:40]
+
+def posted_by_hand(item, known):
+    """The account's own copy of this post, or None. An API error stops the run (nothing is posted)."""
+    media = call("GET", f"{IG_USER}/media", fields="id,caption,timestamp,media_type", limit="30").get("data", [])
+    for m in media:
+        if m["id"] in known: continue
+        same = norm(m.get("caption")) == norm(item["caption"])   # also catches a post put up a day early
+        # another carousel put up on the same day that this script did not post counts too (edited caption)
+        if same or (m["media_type"] == "CAROUSEL_ALBUM" and m["timestamp"][:10] == item["date"]): return m
+    return None
+
+if MODE == "hand_check":   # test only: posts nothing, writes nothing
+    it = next(s for s in sched if s["id"] == POST_ID)
+    known = {v["media_id"] for k, v in posted.items() if k != POST_ID}
+    print("Hand check", POST_ID, "->", posted_by_hand(it, known)); sys.exit(0)
+
+if MODE == "scheduled":
+    for it in [s for s in sched if s.get("by_hand") and s["id"] not in posted and s["date"] <= today]:
+        m = posted_by_hand(it, {v["media_id"] for v in posted.values()})
+        if m:
+            posted[it["id"]] = {"media_id": m["id"], "posted_at": m["timestamp"][:19] + "Z", "by": "hand"}
+            json.dump(posted, open("posted.json", "w"), indent=1)
+            print(f"{it['id']} was already posted by hand.")
 if MODE == "post_id":
     due = [s for s in sched if s["id"] == POST_ID]
 else:
-    due = [s for s in sched if s["id"] not in posted and s["date"] <= today]
+    due = [s for s in sched if s["id"] not in posted and s["date"] <= today
+           and not (s.get("by_hand") and s["date"] == today and datetime.datetime.utcnow().hour < 19)]
     # GitHub's timer is often hours late, so the workflow tries many times a day.
     # At most one post before 19:00 UTC and two in total per day.
     done_today = sum(1 for v in posted.values() if v.get("posted_at", "").startswith(today))

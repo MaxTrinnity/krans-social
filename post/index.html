@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Krans: this week's post</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#211E1A;color:#FAF7F0;font:17px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:25px;line-height:1.25;margin:0 0 2px}.d{color:#EF9F27;margin:0 0 18px}
+.s{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0 24px}.s img{width:100%;display:block;border-radius:8px;background:#332e28;aspect-ratio:4/5}
+button,a.b{display:block;width:100%;padding:15px;margin:0 0 10px;border:0;border-radius:12px;background:#EF9F27;color:#211E1A;font:600 17px system-ui,sans-serif;text-align:center;text-decoration:none}
+button:disabled{opacity:.55}button.q,a.q{background:none;border:1px solid #6b6257;color:#FAF7F0}
+button:focus-visible,a:focus-visible{outline:3px solid #FAF7F0;outline-offset:2px}
+pre{white-space:pre-wrap;font:inherit;background:#2c2823;padding:14px;border-radius:12px;margin:0 0 10px;user-select:all;-webkit-user-select:all}
+.n{color:#cfc7ba;font-size:15px}h2{font-size:18px;margin:26px 0 8px}nav{display:flex;gap:10px;margin-top:26px}nav a{flex:1}
+</style></head><body><main id="m"><p>Loading…</p></main>
+<script>
+const $=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+(async()=>{
+ const m=document.getElementById('m');
+ try{
+  const all=await (await fetch('../schedule.json',{cache:'no-store'})).json();
+  const posted=await (await fetch('../posted.json',{cache:'no-store'})).json().catch(()=>({}));
+  const L=all.filter(x=>x.by_hand).sort((a,b)=>a.date<b.date?-1:1);
+  const now=new Date().toISOString().slice(0,10), want=new URLSearchParams(location.search).get('id');
+  let i=L.findIndex(x=>x.id===want); if(i<0)i=L.findIndex(x=>x.date>=now); if(i<0)i=L.length-1;
+  const p=L[i], dir='../img/'+(p.dir||p.id)+'/';
+  const files=Promise.all(p.slides.map(async(n)=>new File([await (await fetch(dir+n)).blob()],p.id+'_'+n,{type:'image/jpeg'})));
+  files.catch(()=>{});
+  m.replaceChildren();
+  m.append($('h1',{textContent:p.title.replace('Staðreyndir: ','')}),$('p',{className:'d',textContent:new Date(p.date+'T12:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+p.slides.length+' slides'}));
+  if(posted[p.id])m.append($('p',{textContent:'This one is already posted.'}));
+  const save=$('button',{textContent:'Preparing the pictures…',disabled:true});
+  files.then(f=>{save.disabled=false;save.textContent='1. Save all '+f.length+' pictures';
+   save.onclick=async()=>{ if(navigator.canShare&&navigator.canShare({files:f})){try{await navigator.share({files:f})}catch(e){}}
+     else for(const x of f){const a=$('a',{href:URL.createObjectURL(x),download:x.name});document.body.append(a);a.click();a.remove();await new Promise(r=>setTimeout(r,350))}}},
+   ()=>{save.textContent='Press and hold each picture to save it'});
+  const copy=$('button',{textContent:'2. Copy the caption'});
+  copy.onclick=async()=>{try{await navigator.clipboard.writeText(p.caption);copy.textContent='Copied'}catch(e){copy.textContent='Press and hold the text to copy it'}setTimeout(()=>copy.textContent='2. Copy the caption',2500)};
+  m.append(save,$('p',{className:'n',textContent:'On iPhone, choose “Save Images” in the menu that opens.'}),copy,$('a',{className:'b',href:'https://www.instagram.com/krans.is/',textContent:'3. Open Instagram'}),
+   $('p',{className:'n',textContent:'Add the pictures in order, add music, paste the caption and share. If it is not up by about 20:00, it is posted automatically without music.'}));
+  m.append($('h2',{textContent:'Caption'}),$('pre',{textContent:p.caption}),$('h2',{textContent:'Pictures, in order'}));
+  const g=$('div',{className:'s'});p.slides.forEach((n,k)=>g.append($('img',{src:dir+n,alt:'Slide '+(k+1),loading:'lazy'})));m.append(g);
+  const nav=$('nav');if(i>0)nav.append($('a',{className:'b q',href:'?id='+L[i-1].id,textContent:'← Previous'}));if(i<L.length-1)nav.append($('a',{className:'b q',href:'?id='+L[i+1].id,textContent:'Next →'}));m.append(nav);
+ }catch(e){m.replaceChildren($('p',{textContent:'The post could not be loaded. Check your connection and reload the page.'}))}
+})();
+</script></body></html>

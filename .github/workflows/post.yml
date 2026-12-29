@@ -12,7 +12,7 @@ on:
       mode:
         description: "check = test the token only (posts nothing) · scheduled = post the next due post · post_id = post one chosen post now"
         type: choice
-        options: [check, scheduled, post_id, reel_test]
+        options: [check, scheduled, post_id, reel_test, hand_check]
         default: check
       post_id:
         description: "Only for post_id, e.g. P01"
