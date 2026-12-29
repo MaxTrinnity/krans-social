@@ -41,15 +41,18 @@ def publish_reel(item):
     p = call("POST", f"{IG_USER}/media_publish", creation_id=c["id"])
     return p["id"]
 
-def publish(item):
+def publish(item, test=False):
     if item.get("type") == "reel": return publish_reel(item)
     kids = []
     for name in item["slides"]:
-        r = call("POST", f"{IG_USER}/media", image_url=f"{RAW}/{item.get('dir', item['id'])}/{name}", is_carousel_item="true")
+        # "raw": pictures kept on another branch, so that the Pages site on main does not grow
+        base = f"https://raw.githubusercontent.com/MaxTrinnity/krans-social/{item['raw']}" if item.get("raw") else RAW
+        r = call("POST", f"{IG_USER}/media", image_url=f"{base}/{item.get('dir', item['id'])}/{name}", is_carousel_item="true")
         kids.append(r["id"])
     for k in kids: wait_ready(k)
     c = call("POST", f"{IG_USER}/media", media_type="CAROUSEL", children=",".join(kids), caption=item["caption"])
     wait_ready(c["id"])
+    if test: return c["id"]
     p = call("POST", f"{IG_USER}/media_publish", creation_id=c["id"])
     return p["id"]
 
@@ -117,6 +120,13 @@ if MODE == "reel_test":
 if MODE == "story_test":   # test only: Instagram fetches and accepts the picture, nothing is published
     for day in (POST_ID or "2027-01-01").split(","):
         print(f"Story {day}: accepted by Instagram, container {story_container(day)} NOT published")
+    sys.exit(0)
+
+if MODE == "carousel_test":   # test only: builds the whole carousel, publishes nothing
+    for pid in POST_ID.split(","):
+        it = next(s for s in sched if s["id"] == pid)
+        if it.get("type") == "reel": sys.exit("Use reel_test for a Reel.")
+        print(f"{pid}: accepted by Instagram, container {publish(it, test=True)} NOT published")
     sys.exit(0)
 
 today = datetime.date.today().isoformat()
