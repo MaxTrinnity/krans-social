@@ -53,6 +53,39 @@ def publish(item):
     p = call("POST", f"{IG_USER}/media_publish", creation_id=c["id"])
     return p["id"]
 
+# Daily Stories: one picture a day from the "sogur" branch (kept off main so GitHub Pages stays small).
+STORY_RAW = "https://raw.githubusercontent.com/MaxTrinnity/krans-social/sogur/2027"
+STORY_LOG = "stories_posted.json"
+
+def story_container(day):
+    c = call("POST", f"{IG_USER}/media", media_type="STORIES", image_url=f"{STORY_RAW}/{day}.jpg")
+    wait_ready(c["id"])
+    return c["id"]
+
+def daily_story(day):
+    """Posts today's Story once. Never a past day's, never twice, at most 4 tries a day.
+    A problem here is printed and never stops the ordinary post."""
+    if not ("2027-01-01" <= day <= "2027-12-31") or datetime.datetime.utcnow().hour >= 21: return
+    log = json.load(open(STORY_LOG)) if os.path.exists(STORY_LOG) else {}
+    rec = log.get(day, {"tries": 0})
+    if rec.get("done") or rec["tries"] >= 4: return
+    rec["tries"] += 1; log[day] = rec
+    save = lambda: json.dump(log, open(STORY_LOG, "w"), indent=1)
+    save()
+    try:
+        cid = story_container(day)
+    except (SystemExit, Exception) as e:
+        print(f"::warning::Story {day} not posted (will try again): {e}"); return
+    try:
+        rec["media_id"] = call("POST", f"{IG_USER}/media_publish", creation_id=cid)["id"]; rec["done"] = True
+        print(f"Story {day} posted. Media id {rec['media_id']}")
+    except SystemExit as e:      # Instagram said no: safe to try again
+        print(f"::warning::Story {day} not posted (will try again): {e}")
+    except Exception as e:       # no answer: it may be up, so do not risk a second one
+        rec["done"] = True; rec["unsure"] = True
+        print(f"::warning::Story {day}: no answer from Instagram, not trying again: {type(e).__name__}")
+    save()
+
 sched = json.load(open("schedule.json"))
 posted = json.load(open("posted.json")) if os.path.exists("posted.json") else {}
 
@@ -81,7 +114,17 @@ if MODE == "reel_test":
     print(f"OK: Instagram downloaded and processed {rid}. Container {c['id']} was NOT published and expires by itself.")
     sys.exit(0)
 
+if MODE == "story_test":   # test only: Instagram fetches and accepts the picture, nothing is published
+    for day in (POST_ID or "2027-01-01").split(","):
+        print(f"Story {day}: accepted by Instagram, container {story_container(day)} NOT published")
+    sys.exit(0)
+
 today = datetime.date.today().isoformat()
+
+if MODE == "scheduled":
+    daily_story(today)
+    if datetime.datetime.utcnow().hour < 9:   # the early runs are for the Story only
+        print("Before 09:00: Story only."); sys.exit(0)
 
 # by_hand posts (the Saturday fact posts): Max posts them himself with music. The script only
 # steps in from 19:00 UTC on the day, and only if the post is not already on the account.

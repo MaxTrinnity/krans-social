@@ -3,6 +3,7 @@ on:
   schedule:
     # GitHub runs timers late (sometimes hours), so try often; post.py posts at most
     # one post before 19:00 and a second one after 19:00.
+    - cron: "11,41 7-8 * * *"          # early tries, daily Story only
     - cron: "37 9-18 * * *"            # hourly tries from 09:37 Reykjavík
     - cron: "7 9-18 * * *"
     - cron: "41 19-23 * * *"           # evening tries from 19:41
@@ -12,7 +13,7 @@ on:
       mode:
         description: "check = test the token only (posts nothing) · scheduled = post the next due post · post_id = post one chosen post now"
         type: choice
-        options: [check, scheduled, post_id, reel_test, hand_check]
+        options: [check, scheduled, post_id, reel_test, hand_check, story_test]
         default: check
       post_id:
         description: "Only for post_id, e.g. P01"
@@ -36,8 +37,10 @@ jobs:
           POST_ID: ${{ github.event.inputs.post_id }}
         run: python post.py
       - name: Save what was posted
+        if: always()
         run: |
-          if [ -n "$(git status --porcelain posted.json)" ]; then
+          if [ -n "$(git status --porcelain posted.json stories_posted.json)" ]; then
             git config user.name "krans-bot"; git config user.email "krans-bot@users.noreply.github.com"
-            git add posted.json && git commit -m "Posted" && git push
+            git add posted.json stories_posted.json && git commit -m "Posted"
+            for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1
           fi
