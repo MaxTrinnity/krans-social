@@ -1331,19 +1331,12 @@
   "caption": "Hann var rómverskur hermaður.\n\nÁ tímum Díókletíanusar keisara neitaði Georg að afneita Kristi og dó píslarvættisdauða um árið 303. Sagan um drekann kom miklu síðar. Í dag er hann verndardýrlingur skáta og Englands, Georgíu og Katalóníu.\n\n23. apríl er Georgsmessa.\n\nDýrlingur dagsins í Krans: krans.is (hlekkur í bio)\n\nMynd: Heilagur Georg, steindur gluggi, Austurríki, 1340–50. Metropolitan Museum of Art, New York. Almenningseign (Open Access, CC0).\n\n#heilagurgeorg #skátar #steindurgluggi #kaþólsk #krans"
  },
  {
-  "id": "B15",
+  "id": "S21",
+  "type": "reel",
   "date": "2027-04-23",
-  "title": "Landakotskirkja og Guðjón Samúelsson",
-  "slides": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "caption": "Sami maður teiknaði Landakotskirkju og Hallgrímskirkju. Vissirðu það?\n\nLestu áfram →\n\nSagan öll kemur í bókinni Kaþólskt Ísland frá Krans. Væntanleg.\n\nBænir, kirkjuárið og dýrlingarnir á íslensku: krans.is (hlekkur í bio)\n\n#landakotskirkja #guðjónsamúelsson #reykjavík #kaþólsk #krans"
+  "title": "Saga: Heilagur Georg",
+  "video": "S21.mp4",
+  "caption": "Riddarinn og drekinn.\n\nDrekinn er helgisögn. En Georg var til.\n\nLestu um hann í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Uccello, Heilagur Georg og drekinn · Rafael, Heilagur Georg og drekinn. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #dýrlingar #kaþólsk #krans #georg"
  },
  {
   "id": "D13",
@@ -1363,6 +1356,21 @@
   ],
   "caption": "Kokkar, tannlæknar, bókhaldarar og allir sem eru að fara í próf.\n\nHvað gerir þú? Skrifaðu það hér og við finnum þinn dýrling.\n\n#dýrlingar #vinna #próf #kaþólsk #krans",
   "by_hand": true
+ },
+ {
+  "id": "B15",
+  "date": "2027-04-25",
+  "title": "Landakotskirkja og Guðjón Samúelsson",
+  "slides": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "caption": "Sami maður teiknaði Landakotskirkju og Hallgrímskirkju. Vissirðu það?\n\nLestu áfram →\n\nSagan öll kemur í bókinni Kaþólskt Ísland frá Krans. Væntanleg.\n\nBænir, kirkjuárið og dýrlingarnir á íslensku: krans.is (hlekkur í bio)\n\n#landakotskirkja #guðjónsamúelsson #reykjavík #kaþólsk #krans"
  },
  {
   "id": "C24",
@@ -1535,7 +1543,7 @@
   "date": "2027-05-12",
   "title": "Saga: María mey",
   "video": "S05.mp4",
-  "caption": "Ung stúlka sagði já.\n\nMaí er mánuður Maríu.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Fra Angelico, Boðunin · Steindur gluggi, Vitjunin, 1444 · Velázquez, Krýning Maríu og Flekklaus getnaður. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#saga #biblían #kaþólsk #krans #maría #maímánuður"
+  "caption": "Ung stúlka sagði já.\n\nMaí er mánuður Maríu.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Fra Angelico, Boðunin · Steindur gluggi, Vitjunin, 1444 · Velázquez, Krýning Maríu og Flekklaus getnaður. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #maría #maímánuður"
  },
  {
   "id": "A21",
@@ -1644,7 +1652,7 @@
   "date": "2027-05-20",
   "title": "Saga: Rut",
   "video": "S18.mp4",
-  "caption": "Hún neitaði að fara.\n\nRutarbók er ein stysta bók Biblíunnar. Rut varð langamma Davíðs konungs.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: Bach/Gounod, Ave Maria. John Michel leikur á selló (almenningseign).\n\n#saga #biblían #kaþólsk #krans #rut"
+  "caption": "Hún neitaði að fara.\n\nRutarbók er ein stysta bók Biblíunnar. Rut varð langamma Davíðs konungs.\n\nSagan er í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Gustave Doré, myndir úr Biblíunni, 1866. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #biblían #kaþólsk #krans #rut"
  },
  {
   "id": "B19",
@@ -1787,6 +1795,14 @@
    "07.jpg"
   ],
   "caption": "Hún var bóndadóttir og kunni ekki að lesa.\n\nSautján ára leiddi Jóhanna af Örk her Frakka og sá til þess að Karl VII var krýndur í Reims árið 1429. Ári síðar var hún tekin höndum, og hún dó 19 ára, 30. maí 1431. Seinna var dómurinn ógiltur og hún var tekin í tölu dýrlinga.\n\nDýrlingur dagsins í Krans: krans.is (hlekkur í bio)\n\nMynd: Jean-Auguste-Dominique Ingres, Jóhanna af Örk við krýningu Karls VII, 1854. Louvre, París. Almenningseign.\n\n#jóhannaaförk #dýrlingurdagsins #kaþólsk #krans"
+ },
+ {
+  "id": "S20",
+  "type": "reel",
+  "date": "2027-05-30",
+  "title": "Saga: Jóhanna af Örk",
+  "video": "S20.mp4",
+  "caption": "Sautján ára leiddi hún her.\n\nBóndastúlkan sem hlýddi kalli Guðs.\n\nLestu um hana í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Ingres, Jóhanna af Örk · Bastien-Lepage, Jóhanna af Örk · Lenepveu, Umsátrið um Orléans · Rossetti, Jóhanna af Örk. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #dýrlingar #kaþólsk #krans #jóhannaaförk"
  },
  {
   "id": "C32",
@@ -3046,6 +3062,14 @@
   "title": "Verndarengilsbæn",
   "video": "R14.mp4",
   "caption": "Kirkjan kennir að þú eigir þinn eigin engil.\n\n2. október er messa verndarenglanna (Trúfræðsluritið 336).\n\nVistaðu bænina og sendu hana á einhvern sem þarf á henni að halda.\n\nAllar bænirnar eru í Krans á íslensku: krans.is (hlekkur í bio)\n\nMynd: Félix Castelo, Verndarengill, 17. öld. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#bæn #kaþólsk #krans #verndarengill"
+ },
+ {
+  "id": "S19",
+  "type": "reel",
+  "date": "2027-10-03",
+  "title": "Saga: Heilagur Frans",
+  "video": "S19.mp4",
+  "caption": "Hann gaf allt frá sér.\n\nÁ morgun er hátíð hans.\n\nLestu um hann í Krans, á íslensku: krans.is (hlekkur í bio)\n\nMyndir: Giotto, Frans fær sár Krists og Prédikun fyrir fuglunum · Bellini, Frans í eyðimörkinni. Almenningseign.\nTónlist: J.S. Bach, Goldberg-tilbrigðin. Kimiko Ishizaka leikur (CC0).\n\n#saga #dýrlingar #kaþólsk #krans #fransfráassisi"
  },
  {
   "id": "A46",
